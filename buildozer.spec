@@ -1,7 +1,7 @@
 [app]
-title = Analisis Matriks Abdul
-package.name = analisismatriksabdul
-package.domain = org.kampusabdul
+title = Analisis Matriks AbdulF
+package.name = analisismatriksabdulf
+package.domain = org.kampusabdulf
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
 version = 1.0
